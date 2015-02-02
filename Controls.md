@@ -1,7 +1,7 @@
 ##Controls##
 
 Player controls
-Attack
-Jump
-Left
-Right
+* Attack Button
+* Jump Button
+* Left Button
+* Right Button
