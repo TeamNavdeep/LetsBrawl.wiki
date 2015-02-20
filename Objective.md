@@ -1,0 +1,3 @@
+##Winning Conditions##
+
+##Losing Conditions##
