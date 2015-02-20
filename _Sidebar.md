@@ -7,3 +7,5 @@
 [Objective](https://github.com/TeamNavdeep/LetsBrawl/wiki/Objective)
 
 [Items](https://github.com/TeamNavdeep/LetsBrawl/wiki/Items)
+
+[Map](https://github.com/TeamNavdeep/LetsBrawl/wiki/Map)
