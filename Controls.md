@@ -1,7 +1,8 @@
 ##Controls##
 
 Player controls
-* Attack Button
+* Melee Button
+* Shoot Button
 * Jump Button
 * Left Button
 * Right Button
