@@ -2,7 +2,6 @@
 
 ![Imgur](http://i.imgur.com/z3kmEsS.png)
 
-(placeholder image)
 
 ###What is LetsBrawl?###
 LetsBrawl is a online brawling mobile game developed for Android, and iOS devices.
