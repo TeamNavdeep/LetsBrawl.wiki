@@ -11,7 +11,3 @@
 ##Melee Weapons##
 ![](http://i.imgur.com/W11a6Yi.png?1)
 * Combat Knife
-
-##Throwables##
-
-##Consumables##
