@@ -1,4 +1,4 @@
-##Controls/Touch Input##
+##Controls##
 
 ####Action Buttons####
 
