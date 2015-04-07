@@ -13,11 +13,14 @@ Items that are available for the player/user to choose from are:
 * Bottom/Greaves
 * Foot/Boots
 
+##Stats##
+* Health Points (HP) - Life/Hit Points
+* Defense - Takes less damage
+* Move Speed - Movement speed
+* Jump - Jump height
+* Attack/Damage - Inflicts more damage
+* Attack Speed - Can attacks faster
+
 Below is an example of character stats:
 
 ![](http://i.imgur.com/h58iOjs.png)
-
-##Stats##
-* Attack - Inflicts more damage
-* Defense - Takes less damage
-* Speed - Attacks faster
