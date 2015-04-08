@@ -10,4 +10,4 @@
 
 * [Map](https://github.com/TeamNavdeep/LetsBrawl/wiki/Map)
 
-* [Menu]
+* [Menu](https://github.com/TeamNavdeep/LetsBrawl/wiki/Menu)
