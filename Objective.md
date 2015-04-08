@@ -10,8 +10,12 @@ Every time the player inflicts damage their opponent's character, the opponent w
 
 Once the character is knocked out of the map, they will respawn, and lose one of their stock (lives), this continues until one player is alive, and manages to defeat everyone else.
 
+***
+
 ##Winning Conditions##
 The player/user who inflicts enough damage (stock) to their opponent(s), and manage to lose all three stocks (lives) will win.
+
+***
 
 ##Losing Conditions##
 The player/user who loses all three of their stocks (lives) via knock out, falling off maps, etc. will lose.
