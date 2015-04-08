@@ -10,11 +10,12 @@ Items that are available for the player/user to choose from are:
 * Hat/Helmet
 * Top/Chestplate
 * Gloves/Gauntlets
-* Fire Rate changes depending on your gear you have chosen.
 
 Image below displays the slider, where you can customize your character stats:
 
 ![](http://i.imgur.com/u1W4g6v.png)
+
+* Fire Rate changes depending on your gear you have chosen.
 
 ***
 
