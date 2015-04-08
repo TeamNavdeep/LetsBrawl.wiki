@@ -1,1 +1,1 @@
-Comp313 - Software Development Project Winter 2015
+Comp313 - Software Development Project - Winter 2015
