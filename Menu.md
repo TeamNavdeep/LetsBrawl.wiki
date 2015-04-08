@@ -12,6 +12,18 @@ Below is what the menu option looks like:
 
 ##Play Game##
 
+Once clicked, the player will be brought to a screen showing games already made, or they can choose to start their own game.
+
+Below is what the Game Lobby (Host/Join) screen looks like:
+
+![](http://i.imgur.com/plRHkmH.png)
+
+If the player choose to host their own game, they can choose to input a password (optional) to allow only friends to join their game.
+
+Below is a what hosting a game would look like (with password):
+
+![](http://i.imgur.com/IJfpngn.png)
+
 ***
 
 ##Customize Character##
